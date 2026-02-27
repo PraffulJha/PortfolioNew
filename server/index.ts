@@ -14,10 +14,12 @@ declare module "http" {
   }
 }
 
+/*
 app.use(cors({
   origin: "http://localhost:5000", // your Vite client port
   credentials: true,
 }))
+*/
 
 app.use(
   express.json({
